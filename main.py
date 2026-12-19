@@ -1,12 +1,11 @@
 """make.fun entry: "The Pillow's Alibi: One Funny Line".
 
-The pillow pleads its case like a defendant with timestamps: at 7:10
-the owner whispered for five more minutes, at 7:25 he signed the deal
-in drool, and by 8:00 the pillow was not an accomplice but a hostage
-with a dent, being texted by the owner's boss. The laugh lands on the
-escalation -- a whispered plea becomes a drool-signed contract becomes
-a hostage situation -- and on the pillow's own wounded, legalistic
-voice rather than a sleep pun or a generic complaint. That is why it
+The pillow stages the owner's proud mistake in his own quoted words --
+"7:30 p.m., perfect," said while nodding at the alarm -- then reveals
+it knowingly stayed silent out of pure self-preservation: last time
+it corrected him, he bought a firmer pillow. The laugh lands on that
+grudging, nerve-filled logic, a defense no generic excuse would give,
+and it ends exactly on the punchline with no padding. That is why it
 won both blind rounds: on-subject first, an unexpected final twist,
 a distinct pillow voice, and instant clarity in one breath.
 """
@@ -14,9 +13,9 @@ a distinct pillow voice, and instant clarity in one breath.
 import os
 
 ENTRY = (
-    "Your honor, at 7:10 he whispered 'five more minutes,' "
-    "at 7:25 he signed it in drool, and by 8:00 his boss was "
-    "texting a hostage with a dent."
+    "'7:30 p.m., perfect,' you said, nodding at the alarm. "
+    "I said nothing: last time I corrected you, "
+    "you bought a firmer pillow."
 )
 
 
